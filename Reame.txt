@@ -1,0 +1,21 @@
+Navigation mesh and Follower AI Demo!
+
+About:
+The program first loads a mesh from an .obj file and builds a node-graph. 
+When the player character moves, the AI will follow by calculating a path using the A* algorithm on the node-graph. 
+The path is then smoothed using the Simple Stupid Funnel Algorithm. This avoids zig-zagging between triangle centers.
+The navigation mesh, node connections, and calculated paths are visualized with lines to help illustrate the pathfinding.
+
+Demonstrated concepts:
+- Navigation mesh graph generation
+- A* pathfinding
+- Funnel algorithm path smoothing
+
+Dependencies:
+- Windows 10 or later
+- Visual C++ Redistributable 2015-2022
+	- Required for: MSVCP140.dll, VCRUNTIME140.dll, VCRUNTIME140_1.dll, ucrtbase.dll
+	- Install from Microsoft Visual C++ Redistributable if missing
+- DirectX 11 Runtime
+	- Required for: d3d11.dll, dxgi.dll, D3DCOMPILER_47.dll
+
